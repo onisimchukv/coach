@@ -1,7 +1,7 @@
 annoy==1.8.3
 Pillow==4.1.1
 matplotlib==2.0.2
-numpy==1.13.0
+numpy==1.22.0
 pandas==0.20.2
 PyOpenGL==3.1.0
 scipy==0.19.0
